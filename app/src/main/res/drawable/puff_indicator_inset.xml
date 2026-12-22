@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetLeft="2dp"
+    android:insetTop="8dp"
+    android:insetRight="2dp"
+    android:insetBottom="8dp"
+    android:drawable="@drawable/puff_indicator" />

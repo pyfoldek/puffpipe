@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><shape>
+    <solid android:color="?attr/edge_color" />
+    <corners android:radius="@dimen/puff_radius_card" />
+</shape></item>
+    <item android:bottom="@dimen/puff_edge"><shape>
+    <solid android:color="?attr/card_item_background_color" />
+    <corners android:radius="@dimen/puff_radius_card" />
+</shape></item>
+</layer-list>

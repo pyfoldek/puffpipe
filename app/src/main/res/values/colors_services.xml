@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- YouTube -->
+    <color name="light_youtube_primary_color">#D42A3C</color>
+    <color name="light_youtube_accent_color">#D42A3C</color>
+
+    <color name="dark_youtube_primary_color">#FF7A7F</color>
+    <color name="dark_youtube_accent_color">#FF7A7F</color>
+
+    <!-- SoundCloud -->
+    <color name="light_soundcloud_primary_color">#B95000</color>
+    <color name="light_soundcloud_accent_color">#B95000</color>
+
+    <color name="dark_soundcloud_primary_color">#FFA25E</color>
+    <color name="dark_soundcloud_accent_color">#FFA25E</color>
+
+    <!-- PeerTube -->
+    <color name="light_peertube_primary_color">#946200</color>
+    <color name="light_peertube_accent_color">#946200</color>
+
+    <color name="dark_peertube_primary_color">#F3BC55</color>
+    <color name="dark_peertube_accent_color">#F3BC55</color>
+
+    <!-- media.ccc.de -->
+    <color name="light_media_ccc_primary_color">#53606D</color>
+    <color name="light_media_ccc_accent_color">#53606D</color>
+
+    <color name="dark_media_ccc_primary_color">#B7C3D0</color>
+    <color name="dark_media_ccc_accent_color">#B7C3D0</color>
+
+    <!-- Bandcamp -->
+    <color name="light_bandcamp_primary_color">#0A728C</color>
+    <color name="light_bandcamp_accent_color">#0A728C</color>
+
+    <color name="dark_bandcamp_primary_color">#62CBE6</color>
+    <color name="dark_bandcamp_accent_color">#62CBE6</color>
+
+</resources>

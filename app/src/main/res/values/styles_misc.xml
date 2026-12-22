@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Follows service's primary color -->
+    <style name="ServiceColoredButton" parent="Widget.AppCompat.Button.Colored">
+        <item name="colorButtonNormal">?attr/colorPrimary</item>
+        <item name="android:textColor">@color/subscribe_text_color</item>
+        <item name="colorControlHighlight">@color/dark_ripple_color</item>
+    </style>
+
+
+    <!--File picker styles-->
+    <style name="FilePickerThemeLight" parent="NNF_BaseTheme.Light">
+        <item name="colorPrimary">@color/light_youtube_primary_color</item>
+        <item name="colorPrimaryDark">@color/light_youtube_primary_color</item>
+        <item name="colorAccent">@color/light_settings_accent_color</item>
+
+        <item name="actionColor">@color/white</item>
+        <item name="nnf_toolbarTheme">@style/FilePickerToolbarTheme</item>
+
+        <item name="android:windowBackground">@color/light_background_color</item>
+        <item name="nnf_separator_color">@color/light_separator_color</item>
+
+        <item name="alertDialogTheme">@style/FilePickerAlertDialogThemeLight</item>
+    </style>
+
+    <style name="FilePickerThemeDark" parent="NNF_BaseTheme">
+        <item name="colorPrimary">@color/dark_youtube_primary_color</item>
+        <item name="colorPrimaryDark">@color/dark_youtube_primary_color</item>
+        <item name="colorAccent">@color/dark_settings_accent_color</item>
+
+        <item name="actionColor">@color/white</item>
+        <item name="nnf_toolbarTheme">@style/FilePickerToolbarTheme</item>
+
+        <item name="android:windowBackground">@color/dark_background_color</item>
+        <item name="nnf_separator_color">@color/black_separator_color</item>
+
+        <item name="alertDialogTheme">@style/FilePickerAlertDialogThemeDark</item>
+    </style>
+
+    <style name="FilePickerAlertDialogThemeLight" parent="Theme.AppCompat.DayNight.Dialog.Alert">
+        <item name="colorPrimary">@color/light_youtube_primary_color</item>
+        <item name="colorPrimaryDark">@color/light_youtube_primary_color</item>
+        <item name="colorAccent">@color/light_settings_accent_color</item>
+    </style>
+
+    <style name="FilePickerAlertDialogThemeDark" parent="Theme.AppCompat.DayNight.Dialog.Alert">
+        <item name="colorPrimary">@color/dark_youtube_primary_color</item>
+        <item name="colorPrimaryDark">@color/dark_youtube_primary_color</item>
+        <item name="colorAccent">@color/dark_settings_accent_color</item>
+    </style>
+
+    <style name="PlayQueueItemTextTheme">
+        <item name="android:textAppearanceLarge">@style/PlayQueueItemTitle</item>
+        <item name="android:textAppearanceSmall">@style/PlayQueueItemSubtitle</item>
+    </style>
+
+    <style name="PlayQueueItemTitle" parent="TextAppearance.AppCompat.Large">
+        <item name="android:textColor">@color/white</item>
+    </style>
+    <style name="PlayQueueItemSubtitle" parent="TextAppearance.AppCompat.Small">
+        <item name="android:textColor">@color/white_secondary</item>
+    </style>
+
+    <style name="FloatingActionButtonTheme" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="tint">?attr/colorOnPrimary</item>
+    </style>
+
+    <style name="DarkPopupMenu" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="FilePickerToolbarTheme" parent="ThemeOverlay.AppCompat.DayNight.ActionBar">
+        <item name="popupTheme">@style/ToolbarPopupTheme</item>
+    </style>
+
+    <style name="ToolbarTheme" parent="ThemeOverlay.AppCompat.DayNight.ActionBar">
+        <item name="popupTheme">@style/ToolbarPopupTheme</item>
+        <item name="android:textColorPrimary">?attr/actionColor</item>
+        <item name="android:textColorSecondary">?attr/actionColor</item>
+        <item name="colorControlNormal">?attr/actionColor</item>
+        <item name="tint">?attr/actionColor</item>
+        <item name="iconTint">?attr/actionColor</item>
+    </style>
+    <style name="ToolbarPopupTheme" parent="ThemeOverlay.AppCompat.DayNight.ActionBar">
+        <item name="tint">@color/contrastColor</item>
+    </style>
+    <style name="ContrastToolbarTheme" parent="ThemeOverlay.AppCompat.DayNight.ActionBar">
+        <item name="popupTheme">@style/ToolbarPopupTheme</item>
+        <item name="android:textColorPrimary">@color/contrastColor</item>
+        <item name="android:textColorSecondary">@color/contrastColor</item>
+        <item name="tint">@color/contrastColor</item>
+        <item name="iconTint">@color/contrastColor</item>
+        <item name="toolbarSearchColor">@color/contrastColor</item>
+    </style>
+
+    <style name="WhiteTintTheme">
+        <item name="tint">@color/white</item>
+        <item name="iconTint">@color/white</item>
+    </style>
+    <style name="ContrastTintTheme">
+        <item name="tint">@color/contrastColor</item>
+        <item name="iconTint">@color/contrastColor</item>
+    </style>
+
+    <style name="ToolbarSearchInputTheme">
+        <item name="colorPrimary">?attr/toolbarSearchColor</item>
+        <item name="colorPrimaryDark">?attr/toolbarSearchColor</item>
+        <item name="colorAccent">?attr/toolbarSearchColor</item>
+    </style>
+
+    <style name="CircularImageView">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Shapes -->
+    <style name="PuffThumbnail">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/puff_radius_thumbnail</item>
+    </style>
+    <style name="PuffThumbnailLarge">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/puff_radius_thumbnail_large</item>
+    </style>
+
+    <!-- Type -->
+    <style name="PuffToolbarTitle" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textColor">?attr/actionColor</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="PuffToolbarSubtitle" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Big square-ish action under the video -->
+    <style name="PuffTile">
+        <item name="android:background">@drawable/puff_tile</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:gravity">center</item>
+        <item name="android:drawablePadding">6dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">13dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/detail_control_text_size</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+    </style>
+
+    <style name="PuffPrimaryButton">
+        <item name="android:background">@drawable/puff_primary</item>
+        <item name="android:textColor">?attr/colorOnPrimary</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingStart">22dp</item>
+        <item name="android:paddingEnd">22dp</item>
+    </style>
+
+    <!-- Dialogs -->
+    <style name="PuffAlertDialog" parent="ThemeOverlay.Material3.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/puff_dialog</item>
+        <item name="android:backgroundDimAmount">0.5</item>
+    </style>
+
+    <!-- Settings -->
+    <style name="PuffPreferenceTheme" parent="@style/PreferenceThemeOverlay">
+        <item name="preferenceStyle">@style/PuffPreference</item>
+        <item name="preferenceScreenStyle">@style/PuffPreference.Screen</item>
+        <item name="dialogPreferenceStyle">@style/PuffPreference.Dialog</item>
+        <item name="editTextPreferenceStyle">@style/PuffPreference.EditText</item>
+        <item name="switchPreferenceCompatStyle">@style/PuffPreference.Switch</item>
+    </style>
+    <style name="PuffPreference" parent="Preference.Material">
+        <item name="android:layout">@layout/puff_preference</item>
+    </style>
+    <style name="PuffPreference.Screen" parent="Preference.PreferenceScreen.Material">
+        <item name="android:layout">@layout/puff_preference</item>
+    </style>
+    <style name="PuffPreference.Dialog" parent="Preference.DialogPreference.Material">
+        <item name="android:layout">@layout/puff_preference</item>
+    </style>
+    <style name="PuffPreference.EditText" parent="Preference.DialogPreference.EditTextPreference.Material">
+        <item name="android:layout">@layout/puff_preference</item>
+    </style>
+    <style name="PuffPreference.Switch" parent="Preference.SwitchPreferenceCompat.Material">
+        <item name="android:layout">@layout/puff_preference</item>
+        <item name="android:widgetLayout">@layout/puff_preference_switch</item>
+    </style>
+
+</resources>

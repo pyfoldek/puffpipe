@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="contrastColor">@color/white</color>
+    <color name="defaultIconTint">@color/white</color>
+    <color name="on_primary_color">#1B1014</color>
+    <color name="subscribe_text_color">#1B1014</color>
+    <color name="subscribed_background_color">#30343F</color>
+    <color name="subscribed_text_color">#C6CBD8</color>
+</resources>
